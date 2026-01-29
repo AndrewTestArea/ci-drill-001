@@ -10,4 +10,4 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Give notification
-        run: echo "Pushing commits to ci-drill-001"
+        run: echo "Pushing changes to ci-drill-001"
