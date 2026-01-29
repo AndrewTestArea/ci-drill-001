@@ -1,0 +1,13 @@
+name: CI
+
+on:
+  push:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Give notification
+        run: echo "Pushing commits to ci-drill-001"
